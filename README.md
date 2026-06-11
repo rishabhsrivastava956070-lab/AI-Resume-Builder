@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.32+-red?logo=streamlit&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-1.5%20Flash-yellow?logo=google&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-2.5%20Flash-yellow?logo=google&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
