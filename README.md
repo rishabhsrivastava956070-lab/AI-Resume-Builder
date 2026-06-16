@@ -208,6 +208,4 @@ MIT License — free to use, modify, and distribute.
 - [Streamlit](https://streamlit.io/) for the rapid UI framework
 - [ReportLab](https://www.reportlab.com/) for PDF generation
 
----
 
-*Built as a Final Year BTech Major Project.*
